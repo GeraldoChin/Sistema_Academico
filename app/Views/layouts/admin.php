@@ -108,6 +108,7 @@
         <a href="/matriculas">Matrículas</a>
         <a href="/agenda">Agenda</a>
         <a href="/alunos">Alunos</a>
+        <a href="3">Professores</a>
     </div>
 
     <!-- MAIN CONTENT -->
